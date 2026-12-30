@@ -61,5 +61,8 @@ public class FormatterTest {
         Assertions.assertEquals("Just a regular string", result);
     }
 
-
+    @Test
+    void nullArgumentNullReturn() {
+        Assertions.assertNull(Formatter.format(null));
+    }
 }

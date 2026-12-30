@@ -63,7 +63,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.aDL1n:JFormatter:1.0.0")
+    implementation("com.github.aDL1n:JFormatter:1.0.1")
 }
 ```
 
@@ -83,7 +83,7 @@ Add to `pom.xml`:
     <dependency>
         <groupId>com.github.aDL1n</groupId>
         <artifactId>JFormatter</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
     </dependency>
 </dependencies>
 ```

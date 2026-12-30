@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "dev.adlin.library"
-version = "1.0.0"
+version = "1.0.1"
 
 repositories {
     mavenCentral()
@@ -12,6 +12,9 @@ repositories {
 
 dependencies {
     implementation("org.jspecify:jspecify:1.0.1")
+
+    // Source: https://mvnrepository.com/artifact/org.jetbrains/annotations
+    implementation("org.jetbrains:annotations:26.1.0")
 
     testImplementation(platform("org.junit:junit-bom:5.14.1"))
     testImplementation("org.junit.jupiter:junit-jupiter")

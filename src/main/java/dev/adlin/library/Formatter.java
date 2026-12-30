@@ -1,5 +1,6 @@
 package dev.adlin.library;
 
+import org.jetbrains.annotations.Contract;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 
@@ -7,6 +8,7 @@ public final class Formatter {
 
     private static final String PLACEHOLDER = "{}";
 
+    @Contract(value = "null, _ -> null", pure = true)
     public static @Nullable String format(
             final @Nullable String value,
             final @Nullable Object... placeholders
